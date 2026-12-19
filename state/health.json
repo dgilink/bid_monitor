@@ -1,8 +1,8 @@
 {
   "status": "ok",
-  "last_run_at": "2026-12-19T12:38:30+00:00",
+  "last_run_at": "2026-12-19T15:09:48+00:00",
   "fetched_count": 2000,
-  "matched_count": 46,
-  "notified_count": 1,
+  "matched_count": 45,
+  "notified_count": 0,
   "error": null
 }
