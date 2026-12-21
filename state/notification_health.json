@@ -1,10 +1,10 @@
 {
   "last_failure_alert_date": "2026-12-21",
-  "last_heartbeat_date": "2026-12-21",
-  "last_recovery_date": "2026-12-21",
-  "incident_active": true,
+  "last_heartbeat_date": "2026-12-22",
+  "last_recovery_date": "2026-12-22",
+  "incident_active": false,
   "last_core_error": "TIMEOUT (operation=getBidPblancListInfoServc)",
   "last_failure_at": "2026-12-21T19:28:13+09:00",
-  "last_recovered_at": "2026-12-21T00:23:28+09:00",
-  "updated_at": "2026-12-21T19:28:13+09:00"
+  "last_recovered_at": "2026-12-22T00:46:59+09:00",
+  "updated_at": "2026-12-22T00:46:59+09:00"
 }
