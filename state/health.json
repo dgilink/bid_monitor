@@ -1,8 +1,8 @@
 {
-  "status": "failed",
-  "last_run_at": "2026-12-28T20:06:00+00:00",
-  "fetched_count": null,
-  "matched_count": null,
-  "notified_count": null,
-  "error": "TIMEOUT (operation=getBidPblancListInfoServc)"
+  "status": "ok",
+  "last_run_at": "2026-12-29T07:14:37+00:00",
+  "fetched_count": 958,
+  "matched_count": 26,
+  "notified_count": 0,
+  "error": null
 }
